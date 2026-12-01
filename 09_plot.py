@@ -1,7 +1,3 @@
-"""Which shift should you investigate first after inspecting actual versus forecast energy?
-
-Look for a large gap between bars. Check its direction using forecast minus actual.
-"""
 
 from pathlib import Path
 import pandas as pd
@@ -20,5 +16,3 @@ print("Chart saved:", chart.name)
 print("Forecast minus actual:", (shifts["forecast"] - shifts["actual"]).tolist())
 plt.close()
 
-# Expected: Night is overestimated by 25 kWh. A single observation flags a question; more nights would be needed to establish a pattern.
-# Try it: Change Night's forecast to 55. Does the gap grow or does its direction change?
