@@ -1,4 +1,4 @@
-
+#Develope code, to generate Fibonacci numbers using a generator.
 def fib(numbers):
     n1=0
     n2=1
@@ -12,4 +12,3 @@ def fib(numbers):
     return n
 
 print(list(fib(6)))
-    
