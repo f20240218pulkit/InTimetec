@@ -1,3 +1,7 @@
+#Develope code using numpy, to generate a random numbers series having total 1000 numbers (only integers in range 1 to 100); 
+#and calculate the frequency of the unique items in the series. Subsequently, convert this frequency table into a Hisogram.
+#In above frequency table representing series of random numbers; retain only top 5 most frequent values as it is, and replace everything else as ‘Other’, and show them on the bar chart.
+
 import matplotlib.pyplot as plt
 import numpy as np
 

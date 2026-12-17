@@ -1,3 +1,4 @@
+#Develope code, which prints all Prime Numbers between 0 to 10, using list comprehension.
 def is_prime(number):
     if number < 2:
         return False
